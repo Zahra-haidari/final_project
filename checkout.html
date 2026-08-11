@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Sneaker Collection</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <div style="margin: 40px auto; width: 85%;">
+        <a href="index.html" style="text-decoration: none; color: rgb(55, 54, 52); font-weight: bold; font-family: Arial, sans-serif;">&larr; Back to Shop</a>
+    </div>
+
+    <h2 style="text-align: center; font-family: Arial, sans-serif;">
+        ____ ORDER DETAILS & SHIPPING
+    </h2>
+
+    <div class="order-form-container">
+        <form id="orderForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="fullName">Full Name :</label>
+                    <input type="text" id="fullName" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" placeholder="079XXXXXXX" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="selectBrand">Select Brand:</label>
+                    <select id="selectBrand" required>
+                        <option value="">-- Choose Brand --</option>
+                        <option value="Nike">Nike</option>
+                        <option value="Vans">Vans</option>
+                        <option value="Hoka">Hoka</option>
+                        <option value="New Balance">New Balance</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="shoeSize">Shoe Size:</label>
+                    <input type="number" id="shoeSize" min="36" max="46" placeholder="e.g. 42" required>
+                </div>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="address">Shipping Address:</label>
+                <textarea id="address" rows="3" placeholder="City, Street, House number..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-order-btn">Submit Order</button>
+        </form>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SNEAKER COLLECTION</h3>
+                <p>The ultimate destination for premium sneakers.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sneaker Collection. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
